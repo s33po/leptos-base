@@ -73,7 +73,7 @@ jobs:
 
       - name: "Push image"
         if: ${{ github.event_name == 'workflow_dispatch' || env.upd != 0 }}
-        uses: redhat-actions/push-to-registry@v3.0.0
+        uses: redhat-actions/push-to-registry@v3.0.1
         id: "push"
         with:
           tags: ${{ env.IMAGE_FULL }}:${{ env.DEFAULT_TAG }}
