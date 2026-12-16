@@ -51,7 +51,7 @@ jobs:
 
       - name: "Build and Rechunk"
         if: ${{ github.event_name == 'workflow_dispatch' || env.upd != 0 }}
-        uses: redhat-actions/buildah-build@v3.1.0
+        uses: redhat-actions/buildah-build@v3.2.0
         with:
           containerfiles: "/build/Containerfile"
           oci: true
