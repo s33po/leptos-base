@@ -6,7 +6,7 @@ include:
   - standard/persistent-journal.yaml
   - standard/initramfs-full.yaml
   - standard/generic-growfs.yaml
-  - system-configuration.yaml
+  - standard/system-configuration.yaml
 
 packages:
   - amd-gpu-firmware
